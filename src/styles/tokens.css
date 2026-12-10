@@ -1,0 +1,46 @@
+:root {
+  /* Warm, calm, dependable palette */
+  --bg-page: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2efe9;
+  --bg-inset: #e9e4da;
+
+  --ink-primary: #172026;
+  --ink-secondary: #435059;
+  --ink-muted: #66737c;
+
+  --border-subtle: #e4ded3;
+  --border-strong: #cec6b8;
+
+  /* Sage-Teal Primary (Trust & Relief) */
+  --brand-primary: #196458;
+  --brand-primary-hover: #134e44;
+  --brand-primary-soft: #e6f1ee;
+  --brand-primary-border: #b7d7d0;
+
+  /* Warm Ochre (Attention / Worth checking) */
+  --amber-ink: #8a510c;
+  --amber-soft: #fdf3e3;
+  --amber-border: #edd2a4;
+
+  /* Soft Clay / Rust (Errors & Caution) */
+  --danger-ink: #9e3325;
+  --danger-soft: #fbeceb;
+  --danger-border: #ecc1bb;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(23, 32, 38, 0.05);
+  --shadow-md: 0 6px 20px rgba(23, 32, 38, 0.06);
+  --shadow-focus: 0 0 0 3px rgba(25, 100, 88, 0.28);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
